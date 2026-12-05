@@ -191,6 +191,8 @@ header a{
   margin-bottom: 10px;
   text-size: 20px;
   width:10%;
-  text-align: right;
+  background-color: green;
+  border-radius: 25px;
+  text-align: center;
 }
 
