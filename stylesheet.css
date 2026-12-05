@@ -96,3 +96,35 @@ h2 {
   width: 32%;
   height: 210px;
 }
+
+.intro {
+  background-color: red;
+  text-align: center;
+}
+
+.intro p {
+  display: block;
+  margin-bottom: 10px;
+  width:100%;
+}
+.intro a {
+  display: block;
+  margin-bottom: 10px;
+  width:100%;
+}
+.contactInfo {
+  background-color: red;
+  text-align: center;
+}
+
+.contactInfo p {
+  display: block;
+  margin-bottom: 10px;
+  width:100%;
+}
+.contactInfo a {
+  display: block;
+  margin-bottom: 10px;
+  width:100%;
+}
+
