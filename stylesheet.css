@@ -204,4 +204,10 @@ header a{
 html{
   scroll-behavior:smooth;
 }
+#quote1{
+  margin-left: 50px;
+}
 
+#quote2{
+  margin-left: 50px;
+}
