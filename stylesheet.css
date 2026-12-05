@@ -206,8 +206,10 @@ html{
 }
 #quote1{
   margin-left: 50px;
+  border-radius: 25px;
 }
 
 #quote2{
   margin-left: 50px;
+  border-radius: 25px;
 }
