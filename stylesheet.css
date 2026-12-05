@@ -130,6 +130,8 @@ h2 {
   width:25%;
   text-align: center;
   display:inline-block;
+  margin-top: 10px;
+  padding-top:10px;
 }
 
 .intro h1 {
@@ -208,10 +210,14 @@ html{
   margin-left: 50px;
   border-radius: 25px;
   object-fit:cover;
+    margin-top: 10px;
+  padding-top:10px;
 }
 
 #quote2{
   margin-left: 50px;
   border-radius: 25px;
   object-fit:cover;
+    margin-top: 10px;
+  padding-top:10px;
 }
