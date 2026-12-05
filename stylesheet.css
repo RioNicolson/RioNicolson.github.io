@@ -1,5 +1,5 @@
 body {
-  background-color: powder-blue;
+  background-color: aqua;
 }
 h1 {
   color: blue;
@@ -207,9 +207,11 @@ html{
 #quote1{
   margin-left: 50px;
   border-radius: 25px;
+  object-fit:cover;
 }
 
 #quote2{
   margin-left: 50px;
   border-radius: 25px;
+  object-fit:cover;
 }
