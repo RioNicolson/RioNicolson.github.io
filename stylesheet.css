@@ -1,5 +1,5 @@
 body {
-  background-color: purple;
+  background-color: powdered-blue;
 }
 h1 {
   color: blue;
@@ -174,7 +174,7 @@ h2 {
   width:100%;
 }
 header {
-  background-color: blue;
+  background-color: white;
   position: sticky;
   top: 0;
   
