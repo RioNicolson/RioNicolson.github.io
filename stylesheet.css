@@ -225,5 +225,8 @@ html{
 .portfolio h1{
   text-size: 40px;
   color: black;
+  background-color:pink;
+  background-size:contain;
+  border-radius:25px;
 
 }
