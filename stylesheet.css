@@ -223,10 +223,10 @@ html{
 }
 
 #portfoliotitle{
-  text-size: 40px;
+  text-size: 60px;
   color: black;
   background-color:pink;
-  background-size:contain;
+  background-size:10%;
   border-radius:25px;
 
 }
