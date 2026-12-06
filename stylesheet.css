@@ -221,12 +221,15 @@ html{
     margin-top: 10px;
   padding-top:10px;
 }
-
+.titlecontainer{
+  display:flex;
+  justify-content:center;
+}
 #portfoliotitle{
   text-size: 60px;
-  color: black;
-  background-color:pink;
-  background-size:10%;
+  color: white;
+  background-color:black;
+  display:flex;
   border-radius:25px;
 
 }
