@@ -222,7 +222,7 @@ html{
   padding-top:10px;
 }
 
-.portfolio h1{
+#portfoliotitle{
   text-size: 40px;
   color: black;
   background-color:pink;
